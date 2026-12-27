@@ -1,7 +1,7 @@
 {
   "metadata": {
     "season": "2025-26",
-    "last_updated": "2026-12-26T16:01:30Z",
+    "last_updated": "2026-12-27T16:48:10Z",
     "total_games": 380,
     "model_stats": {
       "rmse": 1.48,
@@ -395,81 +395,6 @@
   ],
   "predictions": [
     {
-      "date": "2026-12-26",
-      "date_parsed": "2026-12-26",
-      "home_team": "NEW",
-      "away_team": "MCI",
-      "home_srs": -0.05,
-      "away_srs": 1.05,
-      "predicted_margin": -0.48,
-      "home_win_prob": 0.343,
-      "favored": "MCI",
-      "underdog": "NEW",
-      "spread": -0.48,
-      "adjustments": {
-        "srs_base": -1.1,
-        "home_advantage": 0.63,
-        "home_advantage_raw": 0.3,
-        "form": -0.003,
-        "rest": 0.0,
-        "injury": -0.014,
-        "home_form": -0.23,
-        "away_form": -0.2,
-        "home_rest_days": 216,
-        "away_rest_days": 216,
-        "home_rest_score": 1.0,
-        "away_rest_score": 1.0,
-        "home_injury_score": 0.48,
-        "away_injury_score": 0.36,
-        "home_injuries": [
-          {
-            "name": "Woltemade",
-            "status": "u",
-            "miss_prob": 0.3,
-            "importance": 0.66
-          },
-          {
-            "name": "Wissa",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.28
-          }
-        ],
-        "away_injuries": [
-          {
-            "name": "Kova\u010di\u0107",
-            "status": "i",
-            "miss_prob": 1.0,
-            "importance": 0.24
-          },
-          {
-            "name": "Alleyne",
-            "status": "u",
-            "miss_prob": 0.3,
-            "importance": 0.1
-          },
-          {
-            "name": "Rodrigo",
-            "status": "u",
-            "miss_prob": 0.3,
-            "importance": 0.1
-          },
-          {
-            "name": "Reijnders",
-            "status": "u",
-            "miss_prob": 0.3,
-            "importance": 0.1
-          },
-          {
-            "name": "Phillips",
-            "status": "u",
-            "miss_prob": 0.3,
-            "importance": 0.1
-          }
-        ]
-      }
-    },
-    {
       "date": "2026-12-27",
       "date_parsed": "2026-12-27",
       "home_team": "CRY",
@@ -581,32 +506,38 @@
       "away_team": "NFO",
       "home_srs": 0.48,
       "away_srs": -0.08,
-      "predicted_margin": 1.16,
-      "home_win_prob": 0.833,
+      "predicted_margin": 1.12,
+      "home_win_prob": 0.824,
       "favored": "MNU",
       "underdog": "NFO",
-      "spread": -1.16,
+      "spread": -1.12,
       "adjustments": {
         "srs_base": 0.56,
         "home_advantage": 0.51,
         "home_advantage_raw": 0.3,
         "form": 0.09,
         "rest": 0.0,
-        "injury": -0.002,
+        "injury": -0.045,
         "home_form": 0.86,
         "away_form": -0.04,
         "home_rest_days": 217,
         "away_rest_days": 217,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.48,
-        "away_injury_score": 0.47,
+        "home_injury_score": 0.69,
+        "away_injury_score": 0.32,
         "home_injuries": [
+          {
+            "name": "Cunha",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 0.78
+          },
           {
             "name": "\u0160e\u0161ko",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.35
+            "importance": 0.37
           },
           {
             "name": "Ugarte",
@@ -623,16 +554,10 @@
         ],
         "away_injuries": [
           {
-            "name": "McAtee",
-            "status": "d",
-            "miss_prob": 0.25,
-            "importance": 0.63
-          },
-          {
             "name": "Wood",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.22
+            "importance": 0.23
           },
           {
             "name": "Morato",
@@ -662,32 +587,32 @@
       "away_team": "MCI",
       "home_srs": -0.08,
       "away_srs": 1.05,
-      "predicted_margin": -1.12,
-      "home_win_prob": 0.176,
+      "predicted_margin": -1.05,
+      "home_win_prob": 0.191,
       "favored": "MCI",
       "underdog": "EVE",
-      "spread": -1.12,
+      "spread": -1.05,
       "adjustments": {
         "srs_base": -1.13,
         "home_advantage": 0.11,
         "home_advantage_raw": 0.3,
         "form": -0.052,
         "rest": 0.0,
-        "injury": -0.048,
+        "injury": 0.022,
         "home_form": -0.72,
         "away_form": -0.2,
         "home_rest_days": 219,
         "away_rest_days": 219,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.76,
-        "away_injury_score": 0.36,
+        "home_injury_score": 0.17,
+        "away_injury_score": 0.35,
         "home_injuries": [
           {
-            "name": "Garner",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.69
+            "name": "Grealish",
+            "status": "n",
+            "miss_prob": 0.3,
+            "importance": 0.35
           },
           {
             "name": "Beto",
@@ -701,7 +626,7 @@
             "name": "Kova\u010di\u0107",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.24
+            "importance": 0.23
           },
           {
             "name": "Alleyne",
@@ -738,7 +663,7 @@
       "home_srs": -0.23,
       "away_srs": 0.15,
       "predicted_margin": -0.67,
-      "home_win_prob": 0.288,
+      "home_win_prob": 0.289,
       "favored": "BHA",
       "underdog": "TOT",
       "spread": -0.67,
@@ -748,39 +673,39 @@
         "home_advantage_raw": 0.3,
         "form": 0.099,
         "rest": 0.0,
-        "injury": -0.103,
+        "injury": -0.097,
         "home_form": 0.4,
         "away_form": -0.59,
         "home_rest_days": 219,
         "away_rest_days": 219,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 1.1,
+        "home_injury_score": 1.05,
         "away_injury_score": 0.24,
         "home_injuries": [
           {
             "name": "S\u00e1vio",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.45
+            "importance": 0.42
           },
           {
             "name": "Richarlison",
             "status": "u",
             "miss_prob": 0.3,
-            "importance": 0.41
+            "importance": 0.38
           },
           {
             "name": "Moore",
             "status": "u",
             "miss_prob": 0.3,
-            "importance": 0.31
+            "importance": 0.29
           },
           {
             "name": "Mudryk",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.2
+            "importance": 0.19
           },
           {
             "name": "Romero",
@@ -842,32 +767,38 @@
       "away_team": "SUN",
       "home_srs": 0.48,
       "away_srs": -0.15,
-      "predicted_margin": 1.43,
-      "home_win_prob": 0.883,
+      "predicted_margin": 1.39,
+      "home_win_prob": 0.876,
       "favored": "MNU",
       "underdog": "SUN",
-      "spread": -1.43,
+      "spread": -1.39,
       "adjustments": {
         "srs_base": 0.63,
         "home_advantage": 0.51,
         "home_advantage_raw": 0.3,
         "form": 0.028,
         "rest": 0.0,
-        "injury": 0.257,
+        "injury": 0.217,
         "home_form": 0.86,
         "away_form": 0.58,
         "home_rest_days": 220,
         "away_rest_days": 220,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.48,
-        "away_injury_score": 2.62,
+        "home_injury_score": 0.69,
+        "away_injury_score": 2.5,
         "home_injuries": [
+          {
+            "name": "Cunha",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 0.78
+          },
           {
             "name": "\u0160e\u0161ko",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.35
+            "importance": 0.37
           },
           {
             "name": "Ugarte",
@@ -887,25 +818,25 @@
             "name": "E.Le F\u00e9e",
             "status": "d",
             "miss_prob": 0.5,
-            "importance": 1.0
+            "importance": 0.95
           },
           {
             "name": "Brobbey",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.88
+            "importance": 0.84
           },
           {
             "name": "Xhaka",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.79
+            "importance": 0.75
           },
           {
             "name": "Talbi",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.45
+            "importance": 0.43
           }
         ]
       }
@@ -917,18 +848,18 @@
       "away_team": "LIV",
       "home_srs": 0.17,
       "away_srs": 0.25,
-      "predicted_margin": 0.65,
-      "home_win_prob": 0.707,
+      "predicted_margin": 0.67,
+      "home_win_prob": 0.712,
       "favored": "AVL",
       "underdog": "LIV",
-      "spread": -0.65,
+      "spread": -0.67,
       "adjustments": {
         "srs_base": -0.08,
         "home_advantage": 0.59,
         "home_advantage_raw": 0.3,
         "form": 0.079,
         "rest": 0.0,
-        "injury": 0.061,
+        "injury": 0.079,
         "home_form": 0.53,
         "away_form": -0.26,
         "home_rest_days": 220,
@@ -936,7 +867,7 @@
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
         "home_injury_score": 1.16,
-        "away_injury_score": 1.67,
+        "away_injury_score": 1.82,
         "home_injuries": [
           {
             "name": "Alysson",
@@ -977,16 +908,28 @@
         ],
         "away_injuries": [
           {
+            "name": "Gakpo",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 1.0
+          },
+          {
             "name": "Virgil",
             "status": "d",
             "miss_prob": 0.75,
             "importance": 0.69
           },
           {
-            "name": "Araujo",
+            "name": "Barcola",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 0.55
+          },
+          {
+            "name": "Kerkez",
             "status": "s",
             "miss_prob": 1.0,
-            "importance": 0.69
+            "importance": 0.45
           },
           {
             "name": "Gravenberch",
@@ -1028,52 +971,40 @@
       "away_team": "NFO",
       "home_srs": -0.05,
       "away_srs": -0.08,
-      "predicted_margin": 0.64,
-      "home_win_prob": 0.704,
+      "predicted_margin": 0.66,
+      "home_win_prob": 0.708,
       "favored": "NEW",
       "underdog": "NFO",
-      "spread": -0.64,
+      "spread": -0.66,
       "adjustments": {
         "srs_base": 0.03,
         "home_advantage": 0.63,
         "home_advantage_raw": 0.3,
         "form": -0.019,
         "rest": 0.0,
-        "injury": -0.001,
+        "injury": 0.014,
         "home_form": -0.23,
         "away_form": -0.04,
         "home_rest_days": 220,
         "away_rest_days": 220,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.48,
-        "away_injury_score": 0.47,
+        "home_injury_score": 0.2,
+        "away_injury_score": 0.32,
         "home_injuries": [
           {
             "name": "Woltemade",
             "status": "u",
             "miss_prob": 0.3,
-            "importance": 0.66
-          },
-          {
-            "name": "Wissa",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.28
+            "importance": 0.68
           }
         ],
         "away_injuries": [
           {
-            "name": "McAtee",
-            "status": "d",
-            "miss_prob": 0.25,
-            "importance": 0.63
-          },
-          {
             "name": "Wood",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.22
+            "importance": 0.23
           },
           {
             "name": "Morato",
@@ -1103,18 +1034,18 @@
       "away_team": "BOU",
       "home_srs": -0.25,
       "away_srs": 0.1,
-      "predicted_margin": -0.47,
-      "home_win_prob": 0.349,
+      "predicted_margin": -0.4,
+      "home_win_prob": 0.37,
       "favored": "BOU",
       "underdog": "CRY",
-      "spread": -0.47,
+      "spread": -0.4,
       "adjustments": {
         "srs_base": -0.35,
         "home_advantage": 0.15,
         "home_advantage_raw": 0.3,
         "form": -0.095,
         "rest": 0.0,
-        "injury": -0.173,
+        "injury": -0.105,
         "home_form": -0.71,
         "away_form": 0.24,
         "home_rest_days": 220,
@@ -1122,7 +1053,7 @@
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
         "home_injury_score": 1.47,
-        "away_injury_score": 0.03,
+        "away_injury_score": 0.6,
         "home_injuries": [
           {
             "name": "Mateta",
@@ -1162,6 +1093,12 @@
           }
         ],
         "away_injuries": [
+          {
+            "name": "Truffert",
+            "status": "s",
+            "miss_prob": 1.0,
+            "importance": 0.57
+          },
           {
             "name": "Enes \u00dcnal",
             "status": "u",
@@ -1259,18 +1196,18 @@
       "away_team": "EVE",
       "home_srs": -0.18,
       "away_srs": -0.08,
-      "predicted_margin": 0.96,
-      "home_win_prob": 0.788,
+      "predicted_margin": 0.89,
+      "home_win_prob": 0.771,
       "favored": "LEE",
       "underdog": "EVE",
-      "spread": -0.96,
+      "spread": -0.89,
       "adjustments": {
         "srs_base": -0.1,
         "home_advantage": 0.99,
         "home_advantage_raw": 0.3,
         "form": 0.064,
         "rest": 0.0,
-        "injury": 0.006,
+        "injury": -0.065,
         "home_form": -0.09,
         "away_form": -0.72,
         "home_rest_days": 222,
@@ -1278,7 +1215,7 @@
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
         "home_injury_score": 0.71,
-        "away_injury_score": 0.76,
+        "away_injury_score": 0.17,
         "home_injuries": [
           {
             "name": "Stach",
@@ -1313,10 +1250,10 @@
         ],
         "away_injuries": [
           {
-            "name": "Garner",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.69
+            "name": "Grealish",
+            "status": "n",
+            "miss_prob": 0.3,
+            "importance": 0.35
           },
           {
             "name": "Beto",
@@ -1334,44 +1271,38 @@
       "away_team": "CRY",
       "home_srs": 0.07,
       "away_srs": -0.25,
-      "predicted_margin": 1.22,
-      "home_win_prob": 0.845,
+      "predicted_margin": 1.33,
+      "home_win_prob": 0.866,
       "favored": "BRE",
       "underdog": "CRY",
-      "spread": -1.22,
+      "spread": -1.33,
       "adjustments": {
         "srs_base": 0.32,
         "home_advantage": 0.91,
         "home_advantage_raw": 0.3,
         "form": 0.054,
         "rest": 0.0,
-        "injury": -0.066,
+        "injury": 0.043,
         "home_form": -0.17,
         "away_form": -0.71,
         "home_rest_days": 223,
         "away_rest_days": 223,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 2.02,
+        "home_injury_score": 1.11,
         "away_injury_score": 1.47,
         "home_injuries": [
-          {
-            "name": "Kelleher",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.89
-          },
           {
             "name": "Collins",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.64
+            "importance": 0.62
           },
           {
             "name": "Wilson",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.5
+            "importance": 0.49
           }
         ],
         "away_injuries": [
@@ -1421,27 +1352,33 @@
       "away_team": "AVL",
       "home_srs": 0.1,
       "away_srs": 0.17,
-      "predicted_margin": 0.67,
-      "home_win_prob": 0.711,
+      "predicted_margin": 0.6,
+      "home_win_prob": 0.692,
       "favored": "BOU",
       "underdog": "AVL",
-      "spread": -0.67,
+      "spread": -0.6,
       "adjustments": {
         "srs_base": -0.07,
         "home_advantage": 0.63,
         "home_advantage_raw": 0.3,
         "form": -0.029,
         "rest": 0.0,
-        "injury": 0.136,
+        "injury": 0.068,
         "home_form": 0.24,
         "away_form": 0.53,
         "home_rest_days": 223,
         "away_rest_days": 223,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.03,
+        "home_injury_score": 0.6,
         "away_injury_score": 1.16,
         "home_injuries": [
+          {
+            "name": "Truffert",
+            "status": "s",
+            "miss_prob": 1.0,
+            "importance": 0.57
+          },
           {
             "name": "Enes \u00dcnal",
             "status": "u",
@@ -1496,18 +1433,18 @@
       "away_team": "MNU",
       "home_srs": 0.15,
       "away_srs": 0.48,
-      "predicted_margin": 0.19,
-      "home_win_prob": 0.562,
+      "predicted_margin": 0.21,
+      "home_win_prob": 0.57,
       "favored": "BHA",
       "underdog": "MNU",
-      "spread": -0.19,
+      "spread": -0.21,
       "adjustments": {
         "srs_base": -0.33,
         "home_advantage": 0.63,
         "home_advantage_raw": 0.3,
         "form": -0.145,
         "rest": 0.0,
-        "injury": 0.029,
+        "injury": 0.055,
         "home_form": -0.59,
         "away_form": 0.86,
         "home_rest_days": 223,
@@ -1515,7 +1452,7 @@
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
         "home_injury_score": 0.24,
-        "away_injury_score": 0.48,
+        "away_injury_score": 0.69,
         "home_injuries": [
           {
             "name": "Mitoma",
@@ -1550,10 +1487,16 @@
         ],
         "away_injuries": [
           {
+            "name": "Cunha",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 0.78
+          },
+          {
             "name": "\u0160e\u0161ko",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.35
+            "importance": 0.37
           },
           {
             "name": "Ugarte",
@@ -1577,38 +1520,32 @@
       "away_team": "FUL",
       "home_srs": -0.08,
       "away_srs": -0.1,
-      "predicted_margin": 0.12,
-      "home_win_prob": 0.541,
+      "predicted_margin": 0.14,
+      "home_win_prob": 0.547,
       "favored": "NFO",
       "underdog": "FUL",
-      "spread": -0.12,
+      "spread": -0.14,
       "adjustments": {
         "srs_base": 0.02,
         "home_advantage": -0.05,
         "home_advantage_raw": 0.3,
         "form": -0.029,
         "rest": 0.0,
-        "injury": 0.181,
+        "injury": 0.199,
         "home_form": -0.04,
         "away_form": 0.25,
         "home_rest_days": 223,
         "away_rest_days": 223,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.47,
+        "home_injury_score": 0.32,
         "away_injury_score": 1.97,
         "home_injuries": [
-          {
-            "name": "McAtee",
-            "status": "d",
-            "miss_prob": 0.25,
-            "importance": 0.63
-          },
           {
             "name": "Wood",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.22
+            "importance": 0.23
           },
           {
             "name": "Morato",
@@ -1663,21 +1600,21 @@
         "home_advantage_raw": 0.3,
         "form": -0.06,
         "rest": 0.0,
-        "injury": 0.089,
+        "injury": 0.084,
         "home_form": -0.2,
         "away_form": 0.4,
         "home_rest_days": 224,
         "away_rest_days": 224,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.36,
-        "away_injury_score": 1.1,
+        "home_injury_score": 0.35,
+        "away_injury_score": 1.05,
         "home_injuries": [
           {
             "name": "Kova\u010di\u0107",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.24
+            "importance": 0.23
           },
           {
             "name": "Alleyne",
@@ -1709,25 +1646,25 @@
             "name": "S\u00e1vio",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.45
+            "importance": 0.42
           },
           {
             "name": "Richarlison",
             "status": "u",
             "miss_prob": 0.3,
-            "importance": 0.41
+            "importance": 0.38
           },
           {
             "name": "Moore",
             "status": "u",
             "miss_prob": 0.3,
-            "importance": 0.31
+            "importance": 0.29
           },
           {
             "name": "Mudryk",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.2
+            "importance": 0.19
           },
           {
             "name": "Romero",
@@ -1757,32 +1694,32 @@
       "away_team": "NEW",
       "home_srs": 0.15,
       "away_srs": -0.05,
-      "predicted_margin": 0.12,
-      "home_win_prob": 0.541,
+      "predicted_margin": 0.06,
+      "home_win_prob": 0.521,
       "favored": "CHE",
       "underdog": "NEW",
-      "spread": -0.12,
+      "spread": -0.06,
       "adjustments": {
         "srs_base": 0.2,
         "home_advantage": -0.09,
         "home_advantage_raw": 0.3,
         "form": -0.019,
         "rest": 0.0,
-        "injury": 0.029,
+        "injury": -0.028,
         "home_form": -0.42,
         "away_form": -0.23,
         "home_rest_days": 224,
         "away_rest_days": 224,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.23,
-        "away_injury_score": 0.48,
+        "home_injury_score": 0.44,
+        "away_injury_score": 0.2,
         "home_injuries": [
           {
-            "name": "James",
-            "status": "i",
-            "miss_prob": 1.0,
-            "importance": 0.12
+            "name": "Jo\u00e3o Pedro",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 1.0
           },
           {
             "name": "J\u00f6rgensen",
@@ -1791,15 +1728,15 @@
             "importance": 0.1
           },
           {
-            "name": "Chalobah",
-            "status": "u",
-            "miss_prob": 0.3,
+            "name": "James",
+            "status": "i",
+            "miss_prob": 1.0,
             "importance": 0.1
           },
           {
-            "name": "Gittens",
-            "status": "d",
-            "miss_prob": 0.25,
+            "name": "Chalobah",
+            "status": "u",
+            "miss_prob": 0.3,
             "importance": 0.1
           },
           {
@@ -1814,13 +1751,7 @@
             "name": "Woltemade",
             "status": "u",
             "miss_prob": 0.3,
-            "importance": 0.66
-          },
-          {
-            "name": "Wissa",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.28
+            "importance": 0.68
           }
         ]
       }
@@ -1832,18 +1763,18 @@
       "away_team": "BRE",
       "home_srs": 1.1,
       "away_srs": 0.07,
-      "predicted_margin": 1.98,
-      "home_win_prob": 0.95,
+      "predicted_margin": 1.87,
+      "home_win_prob": 0.94,
       "favored": "ARS",
       "underdog": "BRE",
-      "spread": -1.98,
+      "spread": -1.87,
       "adjustments": {
         "srs_base": 1.03,
         "home_advantage": 0.71,
         "home_advantage_raw": 0.3,
         "form": 0.117,
         "rest": 0.0,
-        "injury": 0.119,
+        "injury": 0.009,
         "home_form": 1.0,
         "away_form": -0.17,
         "home_rest_days": 226,
@@ -1851,7 +1782,7 @@
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
         "home_injury_score": 1.03,
-        "away_injury_score": 2.02,
+        "away_injury_score": 1.11,
         "home_injuries": [
           {
             "name": "Saka",
@@ -1892,22 +1823,16 @@
         ],
         "away_injuries": [
           {
-            "name": "Kelleher",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.89
-          },
-          {
             "name": "Collins",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.64
+            "importance": 0.62
           },
           {
             "name": "Wilson",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.5
+            "importance": 0.49
           }
         ]
       }
@@ -1919,18 +1844,18 @@
       "away_team": "BOU",
       "home_srs": 0.15,
       "away_srs": 0.1,
-      "predicted_margin": 0.57,
-      "home_win_prob": 0.684,
+      "predicted_margin": 0.64,
+      "home_win_prob": 0.704,
       "favored": "BHA",
       "underdog": "BOU",
-      "spread": -0.57,
+      "spread": -0.64,
       "adjustments": {
         "srs_base": 0.05,
         "home_advantage": 0.63,
         "home_advantage_raw": 0.3,
         "form": -0.083,
         "rest": 0.0,
-        "injury": -0.025,
+        "injury": 0.043,
         "home_form": -0.59,
         "away_form": 0.24,
         "home_rest_days": 226,
@@ -1938,7 +1863,7 @@
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
         "home_injury_score": 0.24,
-        "away_injury_score": 0.03,
+        "away_injury_score": 0.6,
         "home_injuries": [
           {
             "name": "Mitoma",
@@ -1973,6 +1898,12 @@
         ],
         "away_injuries": [
           {
+            "name": "Truffert",
+            "status": "s",
+            "miss_prob": 1.0,
+            "importance": 0.57
+          },
+          {
             "name": "Enes \u00dcnal",
             "status": "u",
             "miss_prob": 0.3,
@@ -1988,53 +1919,59 @@
       "away_team": "LIV",
       "home_srs": -0.15,
       "away_srs": 0.25,
-      "predicted_margin": 0.28,
-      "home_win_prob": 0.593,
+      "predicted_margin": 0.31,
+      "home_win_prob": 0.603,
       "favored": "SUN",
       "underdog": "LIV",
-      "spread": -0.28,
+      "spread": -0.31,
       "adjustments": {
         "srs_base": -0.4,
         "home_advantage": 0.71,
         "home_advantage_raw": 0.3,
         "form": 0.084,
         "rest": 0.0,
-        "injury": -0.114,
+        "injury": -0.082,
         "home_form": 0.58,
         "away_form": -0.26,
         "home_rest_days": 226,
         "away_rest_days": 226,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 2.62,
-        "away_injury_score": 1.67,
+        "home_injury_score": 2.5,
+        "away_injury_score": 1.82,
         "home_injuries": [
           {
             "name": "E.Le F\u00e9e",
             "status": "d",
             "miss_prob": 0.5,
-            "importance": 1.0
+            "importance": 0.95
           },
           {
             "name": "Brobbey",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.88
+            "importance": 0.84
           },
           {
             "name": "Xhaka",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.79
+            "importance": 0.75
           },
           {
             "name": "Talbi",
             "status": "i",
             "miss_prob": 1.0,
-            "importance": 0.45
+            "importance": 0.43
           }
         ],
         "away_injuries": [
+          {
+            "name": "Gakpo",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 1.0
+          },
           {
             "name": "Virgil",
             "status": "d",
@@ -2042,10 +1979,16 @@
             "importance": 0.69
           },
           {
-            "name": "Araujo",
+            "name": "Barcola",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 0.55
+          },
+          {
+            "name": "Kerkez",
             "status": "s",
             "miss_prob": 1.0,
-            "importance": 0.69
+            "importance": 0.45
           },
           {
             "name": "Gravenberch",
@@ -2087,32 +2030,32 @@
       "away_team": "AVL",
       "home_srs": -0.08,
       "away_srs": 0.17,
-      "predicted_margin": -0.21,
-      "home_win_prob": 0.429,
+      "predicted_margin": -0.14,
+      "home_win_prob": 0.452,
       "favored": "AVL",
       "underdog": "EVE",
-      "spread": -0.21,
+      "spread": -0.14,
       "adjustments": {
         "srs_base": -0.25,
         "home_advantage": 0.11,
         "home_advantage_raw": 0.3,
         "form": -0.126,
         "rest": 0.0,
-        "injury": 0.049,
+        "injury": 0.119,
         "home_form": -0.72,
         "away_form": 0.53,
         "home_rest_days": 226,
         "away_rest_days": 226,
         "home_rest_score": 1.0,
         "away_rest_score": 1.0,
-        "home_injury_score": 0.76,
+        "home_injury_score": 0.17,
         "away_injury_score": 1.16,
         "home_injuries": [
           {
-            "name": "Garner",
-            "status": "s",
-            "miss_prob": 1.0,
-            "importance": 0.69
+            "name": "Grealish",
+            "status": "n",
+            "miss_prob": 0.3,
+            "importance": 0.35
           },
           {
             "name": "Beto",
@@ -2154,6 +2097,285 @@
           },
           {
             "name": "Watkins",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "date_parsed": "2027-01-06",
+      "home_team": "FUL",
+      "away_team": "TOT",
+      "home_srs": -0.1,
+      "away_srs": -0.23,
+      "predicted_margin": 1.04,
+      "home_win_prob": 0.806,
+      "favored": "FUL",
+      "underdog": "TOT",
+      "spread": -1.04,
+      "adjustments": {
+        "srs_base": 0.13,
+        "home_advantage": 1.03,
+        "home_advantage_raw": 0.3,
+        "form": -0.015,
+        "rest": 0.0,
+        "injury": -0.111,
+        "home_form": 0.25,
+        "away_form": 0.4,
+        "home_rest_days": 227,
+        "away_rest_days": 227,
+        "home_rest_score": 1.0,
+        "away_rest_score": 1.0,
+        "home_injury_score": 1.97,
+        "away_injury_score": 1.05,
+        "home_injuries": [
+          {
+            "name": "Bobb",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 1.0
+          },
+          {
+            "name": "King",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.97
+          }
+        ],
+        "away_injuries": [
+          {
+            "name": "S\u00e1vio",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.42
+          },
+          {
+            "name": "Richarlison",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.38
+          },
+          {
+            "name": "Moore",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.29
+          },
+          {
+            "name": "Mudryk",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.19
+          },
+          {
+            "name": "Romero",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Xavi",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.1
+          },
+          {
+            "name": "Odobert",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "date_parsed": "2027-01-06",
+      "home_team": "CRY",
+      "away_team": "CHE",
+      "home_srs": -0.25,
+      "away_srs": 0.15,
+      "predicted_margin": -0.4,
+      "home_win_prob": 0.369,
+      "favored": "CHE",
+      "underdog": "CRY",
+      "spread": -0.4,
+      "adjustments": {
+        "srs_base": -0.4,
+        "home_advantage": 0.15,
+        "home_advantage_raw": 0.3,
+        "form": -0.029,
+        "rest": 0.0,
+        "injury": -0.124,
+        "home_form": -0.71,
+        "away_form": -0.42,
+        "home_rest_days": 227,
+        "away_rest_days": 227,
+        "home_rest_score": 1.0,
+        "away_rest_score": 1.0,
+        "home_injury_score": 1.47,
+        "away_injury_score": 0.44,
+        "home_injuries": [
+          {
+            "name": "Mateta",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 1.0
+          },
+          {
+            "name": "Strand Larsen",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 0.69
+          },
+          {
+            "name": "Sarr",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.21
+          },
+          {
+            "name": "Devenny",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Esse",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Uche",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          }
+        ],
+        "away_injuries": [
+          {
+            "name": "Jo\u00e3o Pedro",
+            "status": "d",
+            "miss_prob": 0.25,
+            "importance": 1.0
+          },
+          {
+            "name": "J\u00f6rgensen",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "James",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.1
+          },
+          {
+            "name": "Chalobah",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Marc Guiu",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "date_parsed": "2027-01-06",
+      "home_team": "LEE",
+      "away_team": "MCI",
+      "home_srs": -0.18,
+      "away_srs": 1.05,
+      "predicted_margin": -0.27,
+      "home_win_prob": 0.411,
+      "favored": "MCI",
+      "underdog": "LEE",
+      "spread": -0.27,
+      "adjustments": {
+        "srs_base": -1.23,
+        "home_advantage": 0.99,
+        "home_advantage_raw": 0.3,
+        "form": 0.011,
+        "rest": 0.0,
+        "injury": -0.043,
+        "home_form": -0.09,
+        "away_form": -0.2,
+        "home_rest_days": 227,
+        "away_rest_days": 227,
+        "home_rest_score": 1.0,
+        "away_rest_score": 1.0,
+        "home_injury_score": 0.71,
+        "away_injury_score": 0.35,
+        "home_injuries": [
+          {
+            "name": "Stach",
+            "status": "d",
+            "miss_prob": 0.5,
+            "importance": 0.53
+          },
+          {
+            "name": "Aaronson",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.35
+          },
+          {
+            "name": "Gnonto",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Harrison",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Piroe",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          }
+        ],
+        "away_injuries": [
+          {
+            "name": "Kova\u010di\u0107",
+            "status": "i",
+            "miss_prob": 1.0,
+            "importance": 0.23
+          },
+          {
+            "name": "Alleyne",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Rodrigo",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Reijnders",
+            "status": "u",
+            "miss_prob": 0.3,
+            "importance": 0.1
+          },
+          {
+            "name": "Phillips",
             "status": "u",
             "miss_prob": 0.3,
             "importance": 0.1
